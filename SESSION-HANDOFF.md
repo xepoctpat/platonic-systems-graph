@@ -1,4 +1,10 @@
-# Night wrap, 2026-11-23
+# Session handoff, 2026-12-23
+
+Last pass: builder of a god’s house, `kothar` and `hephaestus`. Skipped, unclassified. The graph is unchanged at **242 nodes · 628 edges**, validate **OK**. Only the living notes changed. The table and the open question are in RESEARCH_PLAN section 10.
+
+The rest of this file is the 2026-11-23 wrap, with this skip added to its list.
+
+## Night wrap, 2026-11-23
 
 Stop point on `platonic-systems-graph` `main`: **242 nodes · 628 edges.** Validate at `3bcf33e` was **OK** (42 systems, 200 principles, 33 clusters). Types: gold 154 · cyan 225 · magenta 102 · green 38 · red 41 · orange 68. This wrap commit changes notes only. `data/nodes.yaml`, `data/edges.yaml`, `data/readings.yaml`, and `data/latest.yaml` are unchanged by it. `data/latest.yaml` is `limb-assembly` (nodes `nephthys` and `osiris`). `mystery-religions` stays `stub`. The duplicate `mitra` warnings remain: two cyan edges and three orange edges from `mitra` to `avestan-mithra`. The notes are separate. Do not merge them.
 
@@ -21,6 +27,7 @@ These are recorded. They are not a next cell.
 | `ebc54cc` | Re horizon | Unclassified. Mercer, Utterance 357, §585a, and Budge, Am-Tuat, p. 259. Coming forth from a mouth and a position in the Eastern Horizon is not going forth from the horizon. |
 | `53c686d` | Horizon sailing | Unclassified. Budge, p. 270, is a sailing over the Horizon and a place in the shrine. Ṛgveda 1.50.8–9 and Homeric Hymn 31.8–15 are the day car. |
 | `4cc4e01` | Isis finding | Unclassified. Mercer, Utterance 357, §584a: Isis and Nephthys have seen thee; they have found thee. A seeing and a finding. It is not “Gathering of pieces; return without leaving the cosmos.” |
+| 2026-12-23 | Builder of a god’s house | Unclassified. Iliad 1.605–608 names Hephaestus as the builder. KTU 1.4 V–VI commissions Kothar, and VI 16–17 raises the house with no builder named. No edge between `kothar` and `hephaestus`. |
 
 ## Mitra · Miθra, already filled
 
@@ -83,11 +90,12 @@ If check prints `down`: `python tools/serve.py start` in the background. Port **
 
 ## Next, only from the recorded holds
 
-1. Leave the nine skips closed. Their commits are in the table above.
+1. Leave the ten skips closed. They are in the table above.
 2. Leave the limb-assembly citation on `nephthys` → `osiris`. Utterance 367 §635 stays unscored because there is no Horus node.
 3. Leave Jesus closed.
 4. Leave the Mitra side findings closed.
 5. Leave Yt. 10.13 closed.
 6. Leave `nabta-playa`, Palamite, and Hermetica closed.
+7. Leave the house between `kothar` and `hephaestus` closed, unless a passage names Kothar as the one who built it.
 
-There is no open cell in this wrap.
+There is no open cell in this wrap. The 2026-12-23 pass left one candidate for the next plan, waiting for approval: the smith at the bellows, `kothar` (KTU 1.4 I) and `hephaestus` (Iliad 18.372 and 18.468–477).
