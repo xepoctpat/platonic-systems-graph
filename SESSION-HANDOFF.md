@@ -1,6 +1,8 @@
 # Session handoff, 2026-12-23
 
-Last pass: Platonic citations. Twenty-two notes inside the `platonic` cluster now name their passage. Counts are unchanged. `golden-age-cronus` → `spherical-humans` stays uncited, because no passage opened joins the two stories. The record is in the RESEARCH_PLAN log.
+Last pass: smith at the bellows, `kothar` and `hephaestus`. Encoded as one undirected cyan lateral (shared attribute: KTU 1.4 I:23–28 and Iliad 18.372, 18.468–477). The graph is now **242 nodes · 629 edges** (cyan 226), validate **OK**, and `hephaestus`–`vulcan` now join the main graph. `data/latest.yaml` is `smith-bellows`; reading `smith-bellows` is in `data/readings.yaml`. The house-building skip stays closed.
+
+Before it: Platonic citations. Twenty-two notes inside the `platonic` cluster now name their passage. Counts were unchanged. `golden-age-cronus` → `spherical-humans` stays uncited, because no passage opened joins the two stories. The record is in the RESEARCH_PLAN log.
 
 Before it: builder of a god’s house, `kothar` and `hephaestus`. Skipped, unclassified. The graph is unchanged at **242 nodes · 628 edges**, validate **OK**. Only the living notes changed. The table and the open question are in RESEARCH_PLAN section 10.
 
@@ -100,4 +102,4 @@ If check prints `down`: `python tools/serve.py start` in the background. Port **
 6. Leave `nabta-playa`, Palamite, and Hermetica closed.
 7. Leave the house between `kothar` and `hephaestus` closed, unless a passage names Kothar as the one who built it.
 
-There is no open cell in this wrap. The 2026-12-23 pass left one candidate for the next plan, waiting for approval: the smith at the bellows, `kothar` (KTU 1.4 I) and `hephaestus` (Iliad 18.372 and 18.468–477).
+There is no open cell in this wrap. The smith-at-the-bellows pass (`kothar`–`hephaestus`) is now encoded as a cyan shared attribute.

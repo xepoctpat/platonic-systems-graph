@@ -2569,7 +2569,9 @@ nodes:
     description: >
       Greek smith of the twelve, the name Vulcan translates. A Roman
       fire-of-the-city gap is not claimed until the Volcanalia is opened.
-    refs: ["Livy 22.10.9 (Roman twelve; Greek name by interpretatio)"]
+    refs:
+      - "Livy 22.10.9 (Roman twelve; Greek name by interpretatio)"
+      - "Homer, Iliad 18.372, 18.468–477"
 
   - id: vulcan
     label: "Vulcan"

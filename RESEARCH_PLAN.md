@@ -264,6 +264,28 @@ Zeus’s thunderbolt is made by the Cyclopes (Hesiod, Theogony 139–141). That 
 
 Open question: does a named passage say that Kothar built the house, and not only that he was told to?
 
+### 11. Smith at the bellows
+
+Pass 2026-12-23. Shared attribute. One cyan lateral, undirected, between `kothar` and `hephaestus`. No new node. The house-building skip (section 10) stays closed.
+
+Claim: Kothar-wa-Khasis and Hephaestus are both divine smiths who work at the forge bellows and cast or heat silver and gold.
+
+Sources opened separately: the primary Ugaritic text of KTU 1.4 I:23–43 in the Copenhagen Ugaritic Corpus (CACCHT, `auto_parsing/0.2.7/KTU 1.4.tsv`, with DULAT glosses), and Homer’s *Iliad* 18.372 and 18.468–477 in Perseus (Greek Monro–Allen and A. T. Murray’s Loeb translation). In KTU 1.4 I:23–24, `hyn` (Hayyan, alternate name of Kothar) stands in direct parallel with `ḫss` (Khasis, the second element of `kṯr w ḫss` throughout KTU 1.4 V–VII). Because DULAT glosses `mṣbṭm` (I:24) as “handle” while Ginsberg renders “tongs,” the lateral rests on the bellows (`mpḫm` / `φύσας`) and the casting/heating of silver and gold (`ksp`, `ḫrṣ` / `χρυσόν`, `ἄργυρον`), not on tongs alone.
+
+| Attribute | Kothar-wa-Khasis | Hephaestus |
+|---|---|---|
+| Works at the forge bellows | `hyn ˤly l mpḫm`: Hayyan goes up to the bellows (KTU 1.4 I:23) | Sweating about his bellows (Iliad 18.372); turns twenty bellows toward the fire to blow on the melting-vats (18.468–473) |
+| Pours or heats silver and gold | `yṣq ksp ... ḫrṣ`: pours silver by the thousands and gold by the ten-thousands (KTU 1.4 I:25–28) | Puts stubborn bronze, tin, precious gold, and silver on the fire (Iliad 18.474–475) |
+| Hand tools at the forge | `bd ḫss mṣbṭm`: in the hand(s) of Khasis (KTU 1.4 I:24; Ginsberg “tongs,” DULAT “handle”) | Massive hammer in one hand and tongs (`πυράγρην`) in the other, over the anvil (Iliad 18.476–477) |
+| Objects made in the scene | Furnishings and vessels (canopy, bed, throne, footstool, table, platter) as gifts for Athirat (KTU 1.4 I:21–22, 29–43) | Twenty self-moving wheeled tripods (Iliad 18.373–377) and Achilles’s shield (18.478–485) |
+
+```mermaid
+flowchart LR
+  kothar["Kothar-wa-Khasis"] ---|"cyan · smith at the bellows"| hephaestus["Hephaestus"]
+```
+
+Open: no descent is claimed; the house-building skip stays closed; `tvastr`–`kothar` remains uncited until the Vedic side is opened alongside KTU 1.2 IV.
+
 ---
 
 ## The graph as the instrument
@@ -330,6 +352,7 @@ Skip when the pass would add a god, a text, or a function that the lateral does 
 | 8 | Chariot | Both nodes exist | Encoded 2026-11-22. Shared attribute. One cyan lateral. Ṛgveda 5.63.1 and Yt. 10.124–125 |
 | 9 | Companion | Both nodes exist | Encoded 2026-11-22. Partial swap. One orange lateral. Ṛgveda 5.72 and Yt. 10.145 |
 | 10 | Builder of a god’s house | Both nodes exist | Tested 2026-12-23. Unclassified. No edge. Iliad 1.605–608 names the builder. KTU 1.4 VI 16–17 does not |
+| 11 | Smith at the bellows | Both nodes exist | Encoded 2026-12-23. Shared attribute. One cyan lateral, undirected. KTU 1.4 I:23–28 and Iliad 18.372, 18.468–477 |
 
 ---
 
@@ -359,6 +382,7 @@ Skip when the pass would add a god, a text, or a function that the lateral does 
 - 2026-11-23. Limb assembly. Shared attribute. Citation on the existing green edge `nephthys` → `osiris`. Type, direction, and strength unchanged. Nephthys assembled for Osiris all his limbs and made them well (Mercer 1952, Utterance 364, §616a–c). No second edge. The `isis` → `osiris` edge is not cited. No `horus` node. No edge between `re` and `osiris`. Validate OK: 242 nodes, 628 edges, 42 systems, 200 principles, 33 clusters. `data/latest.yaml` is `limb-assembly`. Side finding, not an encode: Utterance 367, §635, Horus collected the limbs and put him together.
 - 2026-12-23. Builder of a god’s house. Unclassified. Skip. Iliad 1.605–608 (Murray): each god’s palace was built with cunning skill by Hephaestus. KTU 1.4 V–VI (Ginsberg): Baal tells Kothar to build the house, and the line that raises it (VI 16–17) names no builder. No edge between `kothar` and `hephaestus`. No node. No YAML change. `data/latest.yaml` stays `limb-assembly`. Side findings, not encodes: KTU 1.4 I, the smith goes up to the bellows with the tongs in his hands and melts silver and gold, beside Iliad 18.372 and 18.468–477, where Hephaestus works his bellows and puts bronze, tin, gold, and silver on the fire; Iliad 18.369–371, Hephaestus built his own house of bronze; KTU 1.4 VII, a casement is opened in the house; KTU 1.2 IV, Kothar brings and names the clubs, and the existing `tvastr`–`kothar` edge “Two smiths of weapons and forms” cites no passage; Ṛgveda 1.32.2, Tvaṣṭṛ fashioned Indra’s bolt.
 - 2026-12-23. Platonic citations. Twenty-two notes on existing edges inside the `platonic` cluster now name a passage. Type, direction and strength unchanged. Opened in the Perseus English texts: Timaeus (Bury 1929), Symposium (Lamb 1925), Statesman (Fowler 1925), Republic. Corrected: `eros` → `intelligible-paradigm` had called the intermediate steps the Forms; Symposium 210a–211b makes them bodies, souls, laws and knowledge, and only the last sight is beauty itself. Marked as a reading, because the passage stops short: `the-good` → `demiurge`, `eros` → `the-good`, `world-soul` → `demiurge`, `the-good` → `becoming` (green). Not cited: `golden-age-cronus` → `spherical-humans`. The Statesman and the Symposium tell separate stories, and no passage opened joins them.
+- 2026-12-23. Smith at the bellows. Shared attribute. One cyan lateral, undirected, between `kothar` and `hephaestus` (strength 0.75). No new node. Opened separately: KTU 1.4 I:23–43 in the Copenhagen Ugaritic Corpus (CACCHT / DULAT), where Hayyan (`hyn`, parallel to Khasis `ḫss`) goes up to the forge bellows (`mpḫm`) and pours silver and gold (`ksp`, `ḫrṣ`), and Homer’s Iliad 18.372 and 18.468–477 (Perseus Greek and Murray Loeb), where Hephaestus moves about his bellows, turns twenty bellows to the fire, and puts bronze, tin, gold, and silver on the fire. Because DULAT glosses `mṣbṭm` as “handle” while Ginsberg renders “tongs,” the lateral rests on bellows and metal-casting, not tongs alone. Connects the `hephaestus`–`vulcan` pair to the main graph. The house-building skip stays closed. `data/latest.yaml` is `smith-bellows`. Reading `smith-bellows` added to `data/readings.yaml`.
 
 ```mermaid
 flowchart LR

@@ -5153,3 +5153,16 @@ edges:
       is Varuṇa (Ṛgveda 5.72.1 and 5.72.3), and the Avestan companion is
       Ahura (Yt. 10.145, the pair). The sun is a separate sacrifice in
       that verse.
+
+  - from: kothar
+    to: hephaestus
+    type: cyan
+    directed: false
+    strength: 0.75
+    versions: []
+    note: >
+      Shared attribute: smith at the bellows, not descent. Hayyan/Khasis
+      (Kothar-wa-Khasis) goes up to the forge bellows and pours silver and
+      gold (KTU 1.4 I:23–28); Hephaestus moves about his bellows, turns
+      twenty bellows to the fire, and puts bronze, tin, gold, and silver on
+      the fire (Iliad 18.372, 18.468–477).

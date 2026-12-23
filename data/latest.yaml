@@ -2,8 +2,8 @@
 # nodes.yaml and edges.yaml remain the source of truth.
 # Replace this file after each accepted /add-entry pass.
 
-pass: limb-assembly
-label: Limb assembly — shared attribute, Nephthys and Osiris
+pass: smith-bellows
+label: Smith at the bellows — shared attribute, Kothar and Hephaestus
 nodes:
-  - nephthys
-  - osiris
+  - kothar
+  - hephaestus

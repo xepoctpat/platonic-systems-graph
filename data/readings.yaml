@@ -183,3 +183,46 @@ readings:
         - - Companion who is not the sun
           - "Offered to with Varuṇa; both sit for soma (Ṛgveda 5.72.1 and 5.72.3). The sun is not named"
           - "Sacrificed with Ahura as the two gods (Yt. 10.145, the pair). The sun is a separate sacrifice"
+
+  - id: smith-bellows
+    title: "Kothar · Hephaestus"
+    claim: >
+      Kothar-wa-Khasis and Hephaestus share the forge-smith attribute:
+      working at the bellows and casting or heating silver and gold.
+      No historical descent is claimed.
+    status: confirmed
+    mermaid: |
+      flowchart LR
+        kothar["Kothar-wa-Khasis"] ---|"cyan · smith at the bellows"| hephaestus["Hephaestus"]
+    confirmed: >
+      One cyan lateral, undirected. In KTU 1.4 I:23–28 (Copenhagen Ugaritic
+      Corpus / DULAT), Hayyan (alternate name of Kothar) goes up to the forge
+      bellows (mpḫm), Khasis holds mṣbṭm, and he pours silver and gold by the
+      thousands and ten-thousands. In Iliad 18.372 and 18.468–477 (Murray),
+      Hephaestus moves about his bellows, turns twenty bellows toward the fire,
+      and puts bronze, tin, gold, and silver on the fire.
+    open: >
+      The house-building pass (KTU 1.4 V–VI vs Iliad 1.605–608) stays closed
+      and skipped. The Ugaritic noun mṣbṭm (KTU 1.4 I:24) is rendered "tongs"
+      by Ginsberg and glossed "handle" in DULAT, so the lateral rests on the
+      bellows and metal-casting, not on tongs alone.
+    attributes:
+      columns:
+        - label: Attribute
+        - label: "Kothar-wa-Khasis"
+          id: kothar
+        - label: Hephaestus
+          id: hephaestus
+      rows:
+        - - Works at the forge bellows
+          - "Hayyan goes up to the bellows (mpḫm), KTU 1.4 I:23"
+          - "Sweating about his bellows (Iliad 18.372); turns twenty bellows to the fire to blow on the melting-vats (18.468–473)"
+        - - Pours or heats silver and gold
+          - "Pours silver and gold by the thousands and ten-thousands (yṣq ksp ... ḫrṣ), KTU 1.4 I:25–28"
+          - "Puts stubborn bronze, tin, precious gold, and silver on the fire (Iliad 18.474–475)"
+        - - Hand tools at the forge
+          - "mṣbṭm in the hand(s) of Khasis (KTU 1.4 I:24; Ginsberg 'tongs', DULAT 'handle')"
+          - "Massive hammer in one hand and tongs (πυράγρην) in the other, over the anvil (Iliad 18.476–477)"
+        - - Objects made in the scene
+          - "Furnishings and vessels (canopy, bed, throne, footstool, table, platter) as gifts for Athirat (KTU 1.4 I:21–22, 29–43)"
+          - "Twenty self-moving wheeled tripods (Iliad 18.373–377) and Achilles's shield (18.478–485)"
