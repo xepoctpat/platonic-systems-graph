@@ -529,7 +529,7 @@
           "fromLabel": "Demiurge",
           "toLabel": "Genesis Creator",
           "type": "cyan",
-          "note": "Speaker who sees that it is good occupies the craftsman slot.",
+          "note": "God speaks light into being and sees that what is made is good (Genesis 1:3–4, 1:31), occupying the craftsman slot beside the good maker who orders the visible (Timaeus 29e–30a).",
           "directed": false
         },
         {
@@ -539,7 +539,7 @@
           "fromLabel": "Hokhmah",
           "toLabel": "Intelligible Paradigm",
           "type": "cyan",
-          "note": "Present at making as a pattern-companion. Not the Living Creature.",
+          "note": "Wisdom is brought forth before the deep and is beside God as a confidant while heavens and sea are fixed (Proverbs 8:22–30), compared to the eternal Living Creature the craftsman looks to (Timaeus 30c–d, 37d).",
           "directed": false
         },
         {
@@ -549,7 +549,7 @@
           "fromLabel": "Receptacle",
           "toLabel": "Tohu va-Bohu",
           "type": "cyan",
-          "note": "Formless-and-void / tehom is the nearest biblical analogue of chōra.",
+          "note": "Unformed-and-void earth (tohu vavohu) and darkness over the deep (tehom) before speech (Genesis 1:2) beside the unshaped Receptacle before the god marks out the kinds (Timaeus 50d–51a, 53a–b).",
           "directed": false
         },
         {
@@ -559,7 +559,7 @@
           "fromLabel": "Demiurge",
           "toLabel": "Genesis Creator",
           "type": "magenta",
-          "note": "Creatio (classically) without a coeval receptacle versus persuasion of chōra.",
+          "note": "Classical creation from nothing leaves no coeval receptacle, unlike Reason persuading necessity in chōra (Timaeus 48a, 52d–53b); Genesis 1:1–2 itself begins with unformed earth and the deep already present.",
           "directed": false
         },
         {
@@ -569,7 +569,7 @@
           "fromLabel": "The Good",
           "toLabel": "Genesis Creator",
           "type": "magenta",
-          "note": "Beyond-being Good versus a personal speaker who is already a who.",
+          "note": "The Good beyond essence (Republic 509b) versus a God who speaks, sees, separates, and names (Genesis 1:3–5).",
           "directed": false
         },
         {
@@ -579,7 +579,7 @@
           "fromLabel": "Tohu va-Bohu",
           "toLabel": "Becoming",
           "type": "red",
-          "note": "Residual formlessness remains the threat that speech / separation had to master.",
+          "note": "Unformed-and-void earth and darkness over the deep precede God’s separating of light and darkness (Genesis 1:2–4); treating that condition as a continuing threat inside becoming is a reading.",
           "directed": true
         }
       ],
@@ -1005,7 +1005,7 @@
           "fromLabel": "Kothar-wa-Khasis",
           "toLabel": "Demiurge",
           "type": "cyan",
-          "note": "Makes weapons and a palace, not the cosmos from a model.",
+          "note": "Kothar brings down maces (KTU 1.2 IV:11–19), casts silver and gold gifts at the bellows (KTU 1.4 I:23–43), and is commissioned for a house (1.4 V), rather than fashioning the cosmos from an eternal model (Timaeus 29a, 37d).",
           "directed": false
         }
       ],
@@ -1043,7 +1043,7 @@
           "fromLabel": "Tvaṣṭṛ",
           "toLabel": "Kothar-wa-Khasis",
           "type": "cyan",
-          "note": "Two smiths of weapons and forms.",
+          "note": "Tvaṣṭṛ fashions Indra’s thunderbolt (Ṛgveda 1.32.2); Kothar works silver and gold at the bellows (KTU 1.4 I:23–28) and brings down two named maces for Baal against Yam, though their making is not stated (KTU 1.2 IV:11–19).",
           "directed": false
         },
         {
@@ -1659,7 +1659,7 @@
           "fromLabel": "Johannine Logos",
           "toLabel": "Demiurge",
           "type": "cyan",
-          "note": "Same craftsman-intellect slot, now internal to a triune summit.",
+          "note": "All things came into being through the Logos, who was with God and was God (John 1:1–3), filling the craftsman slot beside the Timaean maker (Timaeus 29a, 30a).",
           "directed": false
         },
         {
@@ -1669,7 +1669,7 @@
           "fromLabel": "Incarnation",
           "toLabel": "World Soul",
           "type": "cyan",
-          "note": "Divine life stretched through a body — analogous, not identical, to psychic ensouling.",
+          "note": "The Logos becomes flesh and dwells among us (John 1:14), compared to the World Soul stretched through and around the cosmic body (Timaeus 34b, 36e).",
           "directed": false
         },
         {
@@ -1689,7 +1689,7 @@
           "fromLabel": "Intelligible Paradigm",
           "toLabel": "Johannine Logos",
           "type": "gold",
-          "note": "The Word also absorbs the paradigm — things were made *through* him.",
+          "note": "All things came into being through the Logos, who was with God in the beginning (John 1:1–3); absorbing the Platonic paradigm (Timaeus 30c–d) into the Logos is a patristic reading.",
           "directed": true
         },
         {
@@ -1699,7 +1699,7 @@
           "fromLabel": "Incarnation",
           "toLabel": "Becoming",
           "type": "green",
-          "note": "The divine term enters becoming rather than extracting sparks from it.",
+          "note": "The Logos became flesh and dwelt among us (John 1:14), entering generated becoming (Timaeus 27d–28a) rather than leaving it behind.",
           "directed": true
         },
         {
@@ -1709,7 +1709,7 @@
           "fromLabel": "Incarnation",
           "toLabel": "Eros",
           "type": "orange",
-          "note": "Love that comes down versus love that climbs — complementary, not identical.",
+          "note": "The Logos becoming flesh among mortals (John 1:14) set beside Diotima’s ladder of eros climbing from bodies to beauty itself (Symposium 210a–211c).",
           "directed": false
         }
       ],
@@ -5863,7 +5863,7 @@
           "fromLabel": "The Good",
           "toLabel": "Unmoved Mover",
           "type": "gold",
-          "note": "The mover that moves as beloved inherits Good-as-attractor.",
+          "note": "The unmoved mover causes motion as an object of love and is good as final cause (Metaphysics XII.7, 1072b3–4, 1072b10–11), parallel to the Good every soul pursues (Republic 505d–e); treating that as direct inheritance is a reading.",
           "directed": true
         },
         {
@@ -5923,7 +5923,7 @@
           "fromLabel": "Unmoved Mover",
           "toLabel": "Demiurge",
           "type": "magenta",
-          "note": "Final cause that does not look to a separate model or persuade a receptacle.",
+          "note": "Unmoved final cause whose thinking is thinking of thinking (Metaphysics XII.7, 1072b3–4; XII.9, 1074b33–35), versus a craftsman who looks to an eternal model and persuades necessity (Timaeus 29a, 48a).",
           "directed": false
         },
         {

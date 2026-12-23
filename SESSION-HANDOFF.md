@@ -1,6 +1,8 @@
 # Session handoff, 2026-12-23
 
-Last pass: smith at the bellows, `kothar` and `hephaestus`. Encoded as one undirected cyan lateral (shared attribute: KTU 1.4 I:23–28 and Iliad 18.372, 18.468–477). The graph is now **242 nodes · 629 edges** (cyan 226), validate **OK**, and `hephaestus`–`vulcan` now join the main graph. `data/latest.yaml` is `smith-bellows`; reading `smith-bellows` is in `data/readings.yaml`. The house-building skip stays closed.
+Last pass: citations pass (36 existing edge notes across Aristotle’s Unmoved Mover, Biblical/Christian, Canaanite, and Vedic). Notes only; graph stays at **242 nodes · 629 edges** (cyan 226), validate **OK**. The record is in the RESEARCH_PLAN log.
+
+Before it: smith at the bellows, `kothar` and `hephaestus`. Encoded as one undirected cyan lateral (shared attribute: KTU 1.4 I:23–28 and Iliad 18.372, 18.468–477). `hephaestus`–`vulcan` now join the main graph. `data/latest.yaml` is `smith-bellows`; reading `smith-bellows` is in `data/readings.yaml`. The house-building skip stays closed.
 
 Before it: Platonic citations. Twenty-two notes inside the `platonic` cluster now name their passage. Counts were unchanged. `golden-age-cronus` → `spherical-humans` stays uncited, because no passage opened joins the two stories. The record is in the RESEARCH_PLAN log.
 

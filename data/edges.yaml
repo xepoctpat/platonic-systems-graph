@@ -430,7 +430,7 @@ edges:
     directed: true
     strength: 0.9
     versions: [V3, V11]
-    note: The mover that moves as beloved inherits Good-as-attractor.
+    note: "The unmoved mover causes motion as an object of love and is good as final cause (Metaphysics XII.7, 1072b3–4, 1072b10–11), parallel to the Good every soul pursues (Republic 505d–e); treating that as direct inheritance is a reading."
 
   - from: the-good
     to: attractor
@@ -598,7 +598,7 @@ edges:
     directed: false
     strength: 0.85
     versions: [V3, V7]
-    note: Final cause that does not look to a separate model or persuade a receptacle.
+    note: "Unmoved final cause whose thinking is thinking of thinking (Metaphysics XII.7, 1072b3–4; XII.9, 1074b33–35), versus a craftsman who looks to an eternal model and persuades necessity (Timaeus 29a, 48a)."
 
   - from: self-organization
     to: demiurge
@@ -710,7 +710,7 @@ edges:
     directed: false
     strength: 0.85
     versions: [V4, V7]
-    note: Speaker who sees that it is good occupies the craftsman slot.
+    note: "God speaks light into being and sees that what is made is good (Genesis 1:3–4, 1:31), occupying the craftsman slot beside the good maker who orders the visible (Timaeus 29e–30a)."
 
   - from: demiurge
     to: genesis-creator
@@ -718,7 +718,7 @@ edges:
     directed: false
     strength: 0.8
     versions: [V4, V7, V8]
-    note: Creatio (classically) without a coeval receptacle versus persuasion of chōra.
+    note: "Classical creation from nothing leaves no coeval receptacle, unlike Reason persuading necessity in chōra (Timaeus 48a, 52d–53b); Genesis 1:1–2 itself begins with unformed earth and the deep already present."
 
   - from: receptacle
     to: tohu-vavohu
@@ -726,7 +726,7 @@ edges:
     directed: false
     strength: 0.9
     versions: [V4, V8]
-    note: Formless-and-void / tehom is the nearest biblical analogue of chōra.
+    note: "Unformed-and-void earth (tohu vavohu) and darkness over the deep (tehom) before speech (Genesis 1:2) beside the unshaped Receptacle before the god marks out the kinds (Timaeus 50d–51a, 53a–b)."
 
   - from: demiurge
     to: christian-logos
@@ -742,7 +742,7 @@ edges:
     directed: true
     strength: 0.8
     versions: [V4]
-    note: The Word also absorbs the paradigm — things were made *through* him.
+    note: "All things came into being through the Logos, who was with God in the beginning (John 1:1–3); absorbing the Platonic paradigm (Timaeus 30c–d) into the Logos is a patristic reading."
 
   - from: christian-logos
     to: demiurge
@@ -750,7 +750,7 @@ edges:
     directed: false
     strength: 0.85
     versions: [V4, V5]
-    note: Same craftsman-intellect slot, now internal to a triune summit.
+    note: "All things came into being through the Logos, who was with God and was God (John 1:1–3), filling the craftsman slot beside the Timaean maker (Timaeus 29a, 30a)."
 
   - from: incarnation
     to: world-soul
@@ -758,7 +758,7 @@ edges:
     directed: false
     strength: 0.75
     versions: [V4, V5]
-    note: Divine life stretched through a body — analogous, not identical, to psychic ensouling.
+    note: "The Logos becomes flesh and dwells among us (John 1:14), compared to the World Soul stretched through and around the cosmic body (Timaeus 34b, 36e)."
 
   - from: incarnation
     to: becoming
@@ -766,7 +766,7 @@ edges:
     directed: true
     strength: 0.9
     versions: [V4, V8, V10]
-    note: The divine term enters becoming rather than extracting sparks from it.
+    note: "The Logos became flesh and dwelt among us (John 1:14), entering generated becoming (Timaeus 27d–28a) rather than leaving it behind."
 
   - from: orphic-dionysus
     to: world-soul
@@ -870,7 +870,7 @@ edges:
     directed: true
     strength: 0.7
     versions: [V4, V8]
-    note: Residual formlessness remains the threat that speech / separation had to master.
+    note: "Unformed-and-void earth and darkness over the deep precede God’s separating of light and darkness (Genesis 1:2–4); treating that condition as a continuing threat inside becoming is a reading."
 
   - from: christian-logos
     to: hermetic-nous
@@ -934,7 +934,7 @@ edges:
     directed: false
     strength: 0.7
     versions: [V5, V10]
-    note: Love that comes down versus love that climbs — complementary, not identical.
+    note: "The Logos becoming flesh among mortals (John 1:14) set beside Diotima’s ladder of eros climbing from bodies to beauty itself (Symposium 210a–211c)."
 
   - from: shevirah
     to: orphic-dionysus
@@ -1126,7 +1126,7 @@ edges:
     directed: false
     strength: 0.8
     versions: [V11, V4]
-    note: Beyond-being Good versus a personal speaker who is already a who.
+    note: "The Good beyond essence (Republic 509b) versus a God who speaks, sees, separates, and names (Genesis 1:3–5)."
 
   - from: plotinus-one
     to: the-good
@@ -1390,7 +1390,7 @@ edges:
     directed: false
     strength: 0.85
     versions: [V4]
-    note: System-to-principle interior.
+    note: "System-to-principle interior: the creator who speaks and orders heaven and earth in Genesis 1:1–31."
 
   - from: mystery-religions
     to: mystery-ascent
@@ -2056,7 +2056,7 @@ edges:
     directed: true
     strength: 0.9
     versions: []
-    note: El is the Ugaritic summit.
+    note: "Bull El, father and king who establishes, is the Ugaritic summit whose consent Baal needs for a palace (KTU 1.4 I:4–6, IV:47–62)."
 
   - from: canaanite
     to: baal
@@ -2064,7 +2064,7 @@ edges:
     directed: true
     strength: 0.95
     versions: []
-    note: The Baal Cycle is the system’s main readable action.
+    note: "The Baal Cycle (KTU 1.2, 1.4–1.6) is the system’s main readable action: kingship over Sea, palace, descent to Death, and return."
 
   - from: canaanite
     to: kothar
@@ -2072,7 +2072,7 @@ edges:
     directed: true
     strength: 0.8
     versions: []
-    note: Kothar is the native craftsman of weapons and palace.
+    note: "Kothar-wa-Khasis is the native craftsman: brings down two named maces against Yam (KTU 1.2 IV:11–19), works silver and gold at the bellows (KTU 1.4 I:23–28), and is commissioned for Baal’s house (KTU 1.4 V)."
 
   - from: canaanite
     to: biblical-religion
@@ -2088,7 +2088,7 @@ edges:
     directed: true
     strength: 0.8
     versions: []
-    note: El grants kingship; Baal runs the weather-world.
+    note: "El’s decree names Mightiest Baal king and grants his house (KTU 1.4 IV:43–44, IV:62); Baal appoints the season of his rain and sounds his thunder in the clouds (KTU 1.4 V:6–9)."
 
   - from: el-canaanite
     to: anu
@@ -2112,7 +2112,7 @@ edges:
     directed: true
     strength: 0.9
     versions: []
-    note: Sea challenges kingship; Baal binds him with Kothar’s maces.
+    note: "Baal strikes down Prince Yam (Judge Nahar) with Kothar’s two named maces, Yagrush and Ayyamur, and Athtart calls Yam captive (KTU 1.2 IV:11–30)."
 
   - from: mot
     to: baal
@@ -2120,7 +2120,7 @@ edges:
     directed: true
     strength: 0.95
     versions: []
-    note: Death swallows Baal.
+    note: "Mot sets one lip to earth and one to heaven, and Baal enters his innards and goes down into his mouth (KTU 1.5 II:2–4)."
 
   - from: anat
     to: mot
@@ -2128,7 +2128,7 @@ edges:
     directed: true
     strength: 0.8
     versions: []
-    note: Anat cuts Mot so Baal can return.
+    note: "Anat seizes Mot, splits him with a knife, winnows him in a sieve, burns him in fire, grinds him in a millstone, and scatters him in the field (KTU 1.6 II:30–35)."
 
   - from: anat
     to: baal
@@ -2136,7 +2136,7 @@ edges:
     directed: true
     strength: 0.85
     versions: []
-    note: Return of the storm-king.
+    note: "After Anat destroys Mot (KTU 1.6 II:30–35), El dreams that Mightiest Baal is alive and sends Anat to have Shapsh search for him (KTU 1.6 III:2–9, III:22–IV:20)."
 
   - from: yam
     to: tiamat
@@ -2224,7 +2224,7 @@ edges:
     directed: false
     strength: 0.55
     versions: []
-    note: Makes weapons and a palace, not the cosmos from a model.
+    note: "Kothar brings down maces (KTU 1.2 IV:11–19), casts silver and gold gifts at the bellows (KTU 1.4 I:23–43), and is commissioned for a house (1.4 V), rather than fashioning the cosmos from an eternal model (Timaeus 29a, 37d)."
 
   - from: baal
     to: genesis-creator
@@ -2248,7 +2248,7 @@ edges:
     directed: true
     strength: 0.95
     versions: []
-    note: Ṛta is the Vedic order-name.
+    note: "Ṛta is the Vedic order-name: upheld in highest heaven (Ṛgveda 5.15.2) and firm-seated as the foundation of earth and heaven (Ṛgveda 4.23.8–10)."
 
   - from: vedic
     to: indra
@@ -2256,7 +2256,7 @@ edges:
     directed: true
     strength: 0.95
     versions: []
-    note: Indra is the hymn-major king of this corpus.
+    note: "Indra, wielder of the bolt, is praised as king of all that moves and moves not (Ṛgveda 1.32.15)."
 
   - from: vedic
     to: vedic-purusha
@@ -2264,7 +2264,7 @@ edges:
     directed: true
     strength: 0.85
     versions: []
-    note: Puruṣasūkta is the native body-cosmos hymn.
+    note: "In the Puruṣasūkta, the gods sacrifice Puruṣa and fashion moon, sun, Indra, Agni, air, sky, and earth from his body (Ṛgveda 10.90.6, 10.90.11–14)."
 
   - from: rta
     to: maat
@@ -2280,7 +2280,7 @@ edges:
     directed: true
     strength: 0.8
     versions: []
-    note: Varuṇa guards ṛta.
+    note: "Varuṇa (with Mitra) is called guardian of ṛta (Ṛgveda 5.63.1) and upholder of ṛta by ṛta (Ṛgveda 1.23.5); Varuṇa upholds fixed ordinances (dhṛtavrata, Ṛgveda 1.25.10)."
 
   - from: indra
     to: vrtra
@@ -2288,7 +2288,7 @@ edges:
     directed: true
     strength: 1.0
     versions: []
-    note: Splits the obstructor and releases the waters.
+    note: "Indra smites Vṛtra with Tvaṣṭṛ’s bolt and opens the cave where the waters were penned, releasing them to the sea (Ṛgveda 1.32.1–2, 1.32.5, 1.32.11)."
 
   - from: indra
     to: baal
@@ -2368,7 +2368,7 @@ edges:
     directed: false
     strength: 0.8
     versions: []
-    note: Two smiths of weapons and forms.
+    note: "Tvaṣṭṛ fashions Indra’s thunderbolt (Ṛgveda 1.32.2); Kothar works silver and gold at the bellows (KTU 1.4 I:23–28) and brings down two named maces for Baal against Yam, though their making is not stated (KTU 1.2 IV:11–19)."
 
   - from: tvastr
     to: ptah
@@ -2400,7 +2400,7 @@ edges:
     directed: true
     strength: 0.8
     versions: []
-    note: Soma is pressed for Indra.
+    note: "Soma is pressed and flows through the filter into Indra (Ṛgveda 9.2.1); Indra drinks the pressed Soma before slaying Vṛtra (Ṛgveda 1.32.3)."
 
   - from: surya
     to: re
@@ -2416,7 +2416,7 @@ edges:
     directed: true
     strength: 0.75
     versions: []
-    note: The sun keeps to the ṛta-path.
+    note: "A wider path of ṛta is guided with rays for the sun (Ṛgveda 1.136.2; cf. Varuṇa’s path for Sūrya in 1.24.8, and the twelve-spoked wheel of ṛta in 1.164.11)."
 
   - from: dyaus
     to: anu
@@ -2448,7 +2448,7 @@ edges:
     directed: true
     strength: 0.8
     versions: []
-    note: Sky-earth pair of the hymns.
+    note: "Heaven and Earth (Dyāvāpṛthivī) are praised together as father and mother who sustain all creatures between two bowls (Ṛgveda 1.160.1–2, 1.185.1)."
 
   - from: varuna
     to: maat
@@ -3083,7 +3083,7 @@ edges:
     directed: true
     strength: 0.95
     versions: []
-    note: The mover is the Peripatetic summit.
+    note: "The unmoved mover is the first principle on which the heaven and nature depend (Metaphysics XII.7, 1072b13–14)."
 
   - from: aristotelianism
     to: platonism
@@ -3301,7 +3301,7 @@ edges:
     directed: true
     strength: 0.85
     versions: []
-    note: Proverbs Wisdom is interior, not a second Genesis.
+    note: "Wisdom in Proverbs is created at the beginning of God’s course before the deep and stands with God as the world is fixed (Proverbs 8:22–30)."
 
   - from: hokhmah
     to: sophia-fall
@@ -3317,7 +3317,7 @@ edges:
     directed: false
     strength: 0.65
     versions: []
-    note: Present at making as a pattern-companion. Not the Living Creature.
+    note: "Wisdom is brought forth before the deep and is beside God as a confidant while heavens and sea are fixed (Proverbs 8:22–30), compared to the eternal Living Creature the craftsman looks to (Timaeus 30c–d, 37d)."
 
   - from: process-thought
     to: whitehead-process
@@ -4442,7 +4442,7 @@ edges:
     directed: true
     strength: 0.9
     versions: []
-    note: Rudra is the Vedic howler of this hymn corpus.
+    note: "Rudra is praised as the strong braided-haired lord of heroes, father of the Maruts, and giver of healing medicines (Ṛgveda 1.114.1, 2.33.1–2, 2.33.9)."
 
   - from: vedic
     to: vishnu
@@ -4466,7 +4466,7 @@ edges:
     directed: false
     strength: 0.75
     versions: []
-    note: Nirukta and the Śatarudrīya fuse the two fires.
+    note: "The Ṛgveda directly addresses Agni as “Rudra, the Asura of mighty heaven” (Ṛgveda 2.1.6); the Nirukta and Śatarudrīya references are not yet opened here."
 
   - from: prajapati
     to: brahma
