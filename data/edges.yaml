@@ -46,7 +46,7 @@ edges:
     directed: true
     strength: 1.0
     versions: [V1, V7]
-    note: The craftsman is good and without jealousy; his agency is rooted in the Good.
+    note: "The craftsman is good and without jealousy (Timaeus 29e). Rooting his agency in the Good of the Republic is a reading; the passage does not say it."
 
   - from: intelligible-paradigm
     to: demiurge
@@ -54,7 +54,7 @@ edges:
     directed: true
     strength: 0.95
     versions: [V1]
-    note: The Demiurge looks to the eternal Living Creature as the model of his work.
+    note: "The Demiurge looks to the eternal as the model of his work, and that model is an eternal Living Creature (Timaeus 29a, 37d)."
 
   - from: demiurge
     to: world-soul
@@ -62,7 +62,7 @@ edges:
     directed: true
     strength: 1.0
     versions: [V1, V6]
-    note: The craftsman blends and stretches the World Soul as the cosmos’s governor.
+    note: "The craftsman blends the World Soul, stretches it through the cosmos, and makes it ruler of the body (Timaeus 34b–36d)."
 
   - from: world-soul
     to: ordered-time
@@ -70,7 +70,7 @@ edges:
     directed: true
     strength: 1.0
     versions: [V1, V9]
-    note: Time is generated with the heavens so the soul’s revolutions can number them.
+    note: "Time is generated with the heavens, and the planets set in the soul’s circle of the Other keep its numbers (Timaeus 38b–c)."
 
   - from: demiurge
     to: receptacle
@@ -78,7 +78,7 @@ edges:
     directed: true
     strength: 0.9
     versions: [V1, V8]
-    note: Nous persuades necessity and impresses order on chōra as far as possible.
+    note: "Nous persuades necessity (Timaeus 48a), and the god marks out the disordered kinds with forms and numbers as far as possible (53b)."
 
   - from: receptacle
     to: becoming
@@ -86,7 +86,7 @@ edges:
     directed: true
     strength: 0.95
     versions: [V1, V8]
-    note: Particulars appear in the Receptacle as in a nurse or seat.
+    note: "Particulars appear in the Receptacle as in a nurse (Timaeus 49a), the place that gives room to all that is born (52b)."
 
   - from: demiurge
     to: becoming
@@ -94,7 +94,7 @@ edges:
     directed: true
     strength: 0.9
     versions: [V1]
-    note: The craftsman and the younger gods copy living kinds into the world-body.
+    note: "The craftsman copies the kinds in the Living Creature into the world, and gives the younger gods the mortal ones to make (Timaeus 39e, 41c–d)."
 
   - from: intelligible-paradigm
     to: becoming
@@ -102,7 +102,7 @@ edges:
     directed: true
     strength: 0.85
     versions: [V1]
-    note: The generated cosmos is an image of the complete Living Creature.
+    note: "The generated cosmos is an image of the complete Living Creature (Timaeus 30c–d, 92c)."
 
   - from: becoming
     to: eros
@@ -110,7 +110,7 @@ edges:
     directed: true
     strength: 0.9
     versions: [V1, V10]
-    note: Eros arises in the between of lack and plenty, in mortal becoming.
+    note: "Eros arises in the between of lack and plenty: child of Poverty and Resource, dying and reviving in one day (Symposium 203b–e)."
 
   - from: eros
     to: the-good
@@ -118,7 +118,7 @@ edges:
     directed: true
     strength: 1.0
     versions: [V1, V6, V10]
-    note: The ladder of beauty returns the soul toward the Good as attractor.
+    note: "Love is of the good, to have it always (Symposium 206a). The ladder itself ends at beauty (211c); taking that end as the Good is a reading."
 
   - from: eros
     to: intelligible-paradigm
@@ -126,7 +126,7 @@ edges:
     directed: true
     strength: 0.85
     versions: [V1, V10]
-    note: Intermediate erotic steps are the Forms / the sea of beauty.
+    note: "The steps run through bodies, souls, laws and knowledge to the sea of beauty (Symposium 210a–d). Only the last sight is beauty itself, the Form (210e–211b)."
 
   - from: ordered-time
     to: intelligible-paradigm
@@ -134,7 +134,7 @@ edges:
     directed: true
     strength: 0.8
     versions: [V1, V9]
-    note: Celestial periods imitate the abiding life of the paradigm.
+    note: "Time is a moving image of the abiding eternity (Timaeus 37d), and the celestial periods make the cosmos more like its model (39d–e)."
 
   - from: world-soul
     to: demiurge
@@ -142,7 +142,7 @@ edges:
     directed: true
     strength: 0.75
     versions: [V1, V6]
-    note: The soul is made to circle the Same and look up toward nous.
+    note: "The soul’s circle of the Same is given the rule, and its true turning yields reason and knowledge (Timaeus 36c–d, 37c). Looking up toward the craftsman is a reading."
 
   - from: receptacle
     to: becoming
@@ -150,7 +150,7 @@ edges:
     directed: true
     strength: 0.8
     versions: [V1, V6, V8]
-    note: The wandering cause remains as residual disorder in generated things.
+    note: "The wandering cause has a share in how the cosmos came to be (Timaeus 48a). The Statesman says the old disorder remains in it and in its creatures (273b)."
 
   - from: statesman-cycle
     to: becoming
@@ -158,7 +158,7 @@ edges:
     directed: true
     strength: 0.85
     versions: [V1, V6, V9]
-    note: When the steersman lets go, the world runs down on stored motion.
+    note: "When the steersman lets go, the world runs on its own motion (Statesman 270a, 272e), and the old disorder grows as it forgets (273c–d)."
 
   - from: statesman-cycle
     to: ordered-time
@@ -166,7 +166,7 @@ edges:
     directed: true
     strength: 0.8
     versions: [V1, V9]
-    note: Cosmic reversal turns the clock against its previous numbering.
+    note: "Cosmic reversal turns the clock against its previous numbering: ages stop, then run backward (Statesman 270d–e)."
 
   - from: the-good
     to: becoming
@@ -174,7 +174,7 @@ edges:
     directed: true
     strength: 0.7
     versions: [V1, V6]
-    note: The Good also acts as a pull on the lowest stage (final cause / attractor).
+    note: "The Good also acts as a pull: every soul pursues it and does all it does for its sake (Republic 505d–e). Extending that from souls to all becoming is a reading."
 
   - from: the-good
     to: plotinus-one
@@ -1310,7 +1310,7 @@ edges:
     directed: true
     strength: 0.75
     versions: [V1]
-    note: "Guided epoch: living cosmos under the steersman."
+    note: "Guided epoch: the cosmos, a living creature with intelligence (Statesman 269d), under the god’s own rule (271d)."
 
   - from: golden-age-cronus
     to: spherical-humans
@@ -1326,7 +1326,7 @@ edges:
     directed: true
     strength: 0.9
     versions: [V1]
-    note: "The cut: original whole is split; lack enters."
+    note: "The cut: Zeus slices each round human in two (Symposium 190d), and each half longs for its fellow (191a)."
 
   - from: zeus-division
     to: age-of-exile
@@ -1334,7 +1334,7 @@ edges:
     directed: true
     strength: 0.9
     versions: [V1]
-    note: After the cut, wandering and longing.
+    note: "After the cut, wandering and longing: each half longs for its fellow, and one left alone goes searching (Symposium 191a–b)."
 
   - from: age-of-exile
     to: eros
@@ -1342,7 +1342,7 @@ edges:
     directed: true
     strength: 0.85
     versions: [V1, V10]
-    note: Exile is the condition in which eros arises as return.
+    note: "Exile is the condition in which eros arises as return: love is the craving and pursuit of the lost whole (Symposium 191c–d, 192e–193a)."
 
   - from: zeus-division
     to: symmetry-breaking
@@ -1366,7 +1366,7 @@ edges:
     directed: false
     strength: 0.7
     versions: [V1, V9]
-    note: Cronus epoch as a local name for ordered, guided time.
+    note: "The Cronus epoch belongs to the earlier revolution, which the god ruled and supervised as a whole (Statesman 271c–d): a local name for guided time."
 
   - from: buddhism
     to: sunyata

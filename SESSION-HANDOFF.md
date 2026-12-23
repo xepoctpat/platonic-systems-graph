@@ -1,8 +1,10 @@
 # Session handoff, 2026-12-23
 
-Last pass: builder of a god’s house, `kothar` and `hephaestus`. Skipped, unclassified. The graph is unchanged at **242 nodes · 628 edges**, validate **OK**. Only the living notes changed. The table and the open question are in RESEARCH_PLAN section 10.
+Last pass: Platonic citations. Twenty-two notes inside the `platonic` cluster now name their passage. Counts are unchanged. `golden-age-cronus` → `spherical-humans` stays uncited, because no passage opened joins the two stories. The record is in the RESEARCH_PLAN log.
 
-The rest of this file is the 2026-11-23 wrap, with this skip added to its list.
+Before it: builder of a god’s house, `kothar` and `hephaestus`. Skipped, unclassified. The graph is unchanged at **242 nodes · 628 edges**, validate **OK**. Only the living notes changed. The table and the open question are in RESEARCH_PLAN section 10.
+
+The rest of this file is the 2026-11-23 wrap, with that skip added to its list.
 
 ## Night wrap, 2026-11-23
 
