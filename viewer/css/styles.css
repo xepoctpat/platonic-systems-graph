@@ -860,6 +860,15 @@ body.explaining .search-label { display: none; }
 .x-peers li { display: flex; gap: 12px; margin: 0 0 8px; }
 .x-peers .x-line { width: 60px; margin-top: 2px; }
 
+.x-chain { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 14px; font-size: 17px; font-weight: 600; }
+.x-chain i { color: #b8b0a2; font-style: normal; font-weight: 400; }
+.x-pager { display: flex; align-items: center; gap: 12px; margin: 0 0 8px; }
+.x-pager button { padding: 8px 14px; font-size: 14px; }
+.x-pager button:disabled { opacity: 0.4; cursor: default; }
+.x-row h4 { margin: 0 0 10px; font-size: 14px; font-weight: 400; color: #b8b0a2; }
+.x-row h4 span:first-child { color: var(--ink); font-weight: 600; }
+.x-school { margin-left: 10px; padding: 2px 8px; border: 1px dashed #8a8272; font-size: 13px; }
+
 .x-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .x-sides .x-relation { grid-template-columns: 1fr; gap: 4px; }
 .x-side h4 { margin: 0 0 6px; font-size: 14px; font-weight: 600; color: #b8b0a2; }

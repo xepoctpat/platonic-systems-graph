@@ -1,4 +1,5 @@
 import { EDGE_COLOR, EDGE_TYPES, clusterColor, esc } from "./data.js";
+import { walkableFrom } from "./layout.js";
 import { state } from "./state.js";
 
 const PHRASE = {
@@ -35,6 +36,8 @@ let focus = "";
 let other = "";
 let onNavigate = () => {};
 const hiddenTypes = new Set();
+const MAX_CHAINS = 5;
+let chainIndex = 0;
 
 function fold(text) {
   return String(text || "")
@@ -197,6 +200,84 @@ function singleHtml() {
   );
 }
 
+function isSchool(id) {
+  const data = nodeData(id);
+  return Boolean(data) && data.kind === "system";
+}
+
+function passesSchool(from, to, ends) {
+  return [from, to].some((id) => isSchool(id) && !ends.includes(id));
+}
+
+function byFewestSchools(a, b) {
+  return a.viaSchool - b.viaSchool || a.nodes.join().localeCompare(b.nodes.join());
+}
+
+// Arrows are ignored on purpose: findRoute() prefers routes that follow them,
+// which can be longer than the shortest chain.
+function shortestChains(src, dst) {
+  const ends = [src, dst];
+  const reached = new Map([[src, { depth: 0, count: 1, best: [{ nodes: [src], viaSchool: 0 }] }]]);
+  const queue = [src];
+  for (let i = 0; i < queue.length && queue[i] !== dst; i += 1) {
+    const id = queue[i];
+    const here = reached.get(id);
+    here.best.sort(byFewestSchools);
+    here.best.length = Math.min(here.best.length, MAX_CHAINS);
+    new Set(walkableFrom(id, true).map((hop) => hop.to)).forEach((to) => {
+      if (!reached.has(to)) {
+        reached.set(to, { depth: here.depth + 1, count: 0, best: [] });
+        queue.push(to);
+      }
+      const next = reached.get(to);
+      if (next.depth !== here.depth + 1) return;
+      next.count += here.count;
+      const cost = passesSchool(id, to, ends) ? 1 : 0;
+      here.best.forEach((chain) => next.best.push({ nodes: [...chain.nodes, to], viaSchool: chain.viaSchool + cost }));
+    });
+  }
+  const end = reached.get(dst);
+  if (!end) return { count: 0, chains: [] };
+  end.best.sort(byFewestSchools);
+  return { count: end.count, chains: end.best.slice(0, MAX_CHAINS).map((chain) => chain.nodes) };
+}
+
+function chainHtml() {
+  const { count, chains } = shortestChains(focus, other);
+  if (!count) return `<h3>Shortest chain</h3><p class="x-empty">No chain of recorded lines joins these two.</p>`;
+  const nodes = chains[chainIndex];
+  const ends = [focus, other];
+  const steps = nodes.slice(1).map((to, i) => {
+    const from = nodes[i];
+    const school = passesSchool(from, to, ends) ? `<span class="x-school">through a school</span>` : "";
+    return (
+      `<li class="x-row"><h4><span>Step ${i + 1}</span> from ${esc(labelOf(from))}${school}</h4>` +
+      `${linesByPartner(from).get(to).map((line, n) => lineRow(line, n)).join("")}</li>`
+    );
+  });
+  const pager =
+    count > 1
+      ? `<div class="x-pager"><button type="button" data-chain="-1"${chainIndex === 0 ? " disabled" : ""}>Previous</button>` +
+        `<span>Chain ${chainIndex + 1} of ${chains.length}</span>` +
+        `<button type="button" data-chain="1"${chainIndex === chains.length - 1 ? " disabled" : ""}>Next</button></div>` +
+        `<p class="x-empty">${count} chains are this short${count > chains.length ? `; ${chains.length} are shown` : ""}. ` +
+        `Those with the fewest steps through a school come first.</p>`
+      : "";
+  return (
+    `<h3>Shortest chain: ${steps.length} steps</h3>` +
+    `<p class="x-empty">Each step is recorded on its own. The chain is not evidence that the two ends are related.</p>${pager}` +
+    `<p class="x-chain">${nodes.map((id) => `<span>${esc(labelOf(id))}</span>`).join(`<i aria-label="then">→</i>`)}</p>` +
+    `<ol class="x-rows">${steps.join("")}</ol>`
+  );
+}
+
+function turnChain(by) {
+  chainIndex += by;
+  render();
+  const button = panel.querySelector(`[data-chain="${by}"]`);
+  (button.disabled ? panel.querySelector(`[data-chain="${-by}"]`) : button).focus();
+}
+
 function pairHtml() {
   const mine = linesByPartner(focus);
   const theirs = linesByPartner(other);
@@ -221,7 +302,8 @@ function pairHtml() {
               `${side(focus, mine.get(id), id)}${side(other, theirs.get(id), id)}</div></li>`
           )
           .join("")}</ul>`
-      : `<p class="x-empty">Nothing in the graph connects to both.</p>`)
+      : `<p class="x-empty">Nothing in the graph connects to both.</p>`) +
+    (direct.length || shared.length ? "" : chainHtml())
   );
 }
 
@@ -298,6 +380,7 @@ function render() {
 function navigate(nextFocus, nextOther) {
   focus = nextFocus;
   other = nextOther && nextOther !== nextFocus ? nextOther : "";
+  chainIndex = 0;
   render();
   panel.scrollTop = 0;
   onNavigate(focus, other);
@@ -328,6 +411,8 @@ function mount(el) {
     const name = ev.target.closest("[data-explain]");
     if (name) return navigate(name.dataset.explain, "");
     if (ev.target.closest("[data-clear-pair]")) return navigate(focus, "");
+    const turn = ev.target.closest("[data-chain]");
+    if (turn) return turnChain(Number(turn.dataset.chain));
     const chip = ev.target.closest("[data-type]");
     if (!chip) return undefined;
     const type = chip.dataset.type;
