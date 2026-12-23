@@ -25,6 +25,7 @@ export const state = {
   sheetOn: false,
   readingOn: false,
   explainOn: false,
+  threadsOn: false,
   parkAside: false,
   allClusters: []
 };

@@ -33,6 +33,7 @@ import {
 import { renderExplain } from "./explain.js";
 import { renderReading } from "./reading.js";
 import { renderSheet } from "./sheet.js";
+import { renderThreads } from "./threads.js";
 import { state } from "./state.js";
 
 const status = document.getElementById("status");
@@ -50,6 +51,50 @@ function leaveExplain() {
   document.body.classList.remove("explaining");
   document.getElementById("explain-view").hidden = true;
   if (location.hash.startsWith("#explain=")) setHashId("");
+}
+
+function leaveThreads() {
+  if (!state.threadsOn) return;
+  state.threadsOn = false;
+  deactivate(["threads"]);
+  document.body.classList.remove("threading");
+  document.getElementById("threads-view").hidden = true;
+  if (location.hash.startsWith("#threads")) setHashId("");
+}
+
+function readThreadsHash() {
+  if (!/^#threads(=|&|$)/.test(location.hash)) return null;
+  const params = new URLSearchParams(location.hash.slice(1));
+  const read = (key) => params.get(key) || "";
+  return { school: read("threads"), versus: read("with"), name: read("name"), to: read("to") };
+}
+
+function threadsHash({ school, versus, name, to }) {
+  const parts = [["with", versus], ["name", name], ["to", to]].filter(([, value]) => value);
+  return (
+    (school ? "#threads=" + encodeURIComponent(school) : "#threads") +
+    parts.map(([key, value]) => `&${key}=${encodeURIComponent(value)}`).join("")
+  );
+}
+
+function openThreads(wanted, replace) {
+  if (!state.threadsOn) {
+    leaveSheet();
+    clearPath(false);
+    state.focusId = null;
+    state.threadsOn = true;
+    document.getElementById("threads").classList.add("active");
+    deactivate(["field", "open-interiors", "heavy-pairs", "all-pairs", "help", "findings"]);
+    document.body.classList.add("threading");
+    document.getElementById("cy").classList.add("off");
+    document.getElementById("threads-view").hidden = false;
+  }
+  renderThreads(document.getElementById("threads-view"), wanted, (view) => {
+    const next = threadsHash(view);
+    if (location.hash !== next) history[replace ? "replaceState" : "pushState"](null, "", next);
+    replace = false;
+    status.textContent = "";
+  });
 }
 
 function readExplainHash() {
@@ -79,6 +124,7 @@ function openExplain(id, withId) {
 
 function leaveReading() {
   leaveExplain();
+  leaveThreads();
   state.readingOn = false;
   const btn = document.getElementById("reading");
   if (btn) btn.classList.remove("active");
@@ -378,7 +424,7 @@ function openFromSheet(nodeId) {
 }
 
 function restoreGraphMode() {
-  if (state.sheetOn || state.readingOn || state.explainOn) return;
+  if (state.sheetOn || state.readingOn || state.explainOn || state.threadsOn) return;
   if (state.fieldMode) document.getElementById("field").classList.add("active");
   else document.getElementById("open-interiors").classList.add("active");
   if (state.schoolRing && state.heavyPairs) document.getElementById("heavy-pairs").classList.add("active");
@@ -427,6 +473,11 @@ function openReading(kind, row) {
 }
 
 function applyHash() {
+  const threads = readThreadsHash();
+  if (threads) {
+    openThreads(threads);
+    return true;
+  }
   const explained = readExplainHash();
   if (explained) {
     openExplain(explained.id, explained.withId);
@@ -818,7 +869,7 @@ async function init() {
     openJump(btn.getAttribute("data-jump"), btn.getAttribute("data-edge"));
   });
   window.addEventListener("hashchange", () => {
-    if (!readExplainHash()) leaveSheet();
+    if (!readExplainHash() && !readThreadsHash()) leaveSheet();
     if (!applyHash()) {
       state.focusId = null;
       applyFilter();
@@ -968,8 +1019,24 @@ async function init() {
     cy.fit(cy.elements(":visible"), 30);
   });
   document.getElementById("explain").addEventListener("click", () => {
-    if (state.explainOn) document.getElementById("field").click();
-    else openExplain(state.focusId);
+    if (state.explainOn) return;
+    const threads = readThreadsHash();
+    openExplain(threads ? threads.name : state.focusId, threads ? threads.to : "");
+  });
+  document.getElementById("threads").addEventListener("click", () => {
+    if (state.threadsOn) return;
+    const explained = readExplainHash();
+    openThreads({ name: explained ? explained.id : state.focusId, to: explained ? explained.withId : "" });
+  });
+  document.getElementById("threads-view").addEventListener("click", (ev) => {
+    const btn = ev.target.closest("[data-open-explain]");
+    if (btn) openExplain(btn.dataset.openExplain, btn.dataset.with);
+  });
+  document.getElementById("more").addEventListener("click", (ev) => {
+    if (ev.target.closest("button")) document.getElementById("more").open = false;
+  });
+  document.addEventListener("click", (ev) => {
+    if (!ev.target.closest("#more")) document.getElementById("more").open = false;
   });
   document.getElementById("sheet").addEventListener("click", () => {
     if (state.sheetOn) {
@@ -1062,7 +1129,7 @@ async function init() {
     if (nb) nb.hidden = true;
   }
   applyFilter();
-  if (!applyHash()) showGuide();
+  if (!applyHash()) openThreads({}, true);
 }
 
 init();

@@ -101,6 +101,7 @@ export function showGuide() {
     `<h2>How to use this</h2>` +
     `<div class="meta">Schools on a ring · a line is a mix of findings · not a spine</div>` +
     `<ol class="guide">` +
+    `<li><strong>Threads</strong> is the opening view: two rows of names joined by their recorded lines. Point to follow a thread, click to read its reason. The other views are under <strong>More views</strong>.</li>` +
     `<li><strong>Field</strong> groups neighboring schools. A line keeps every finding between two groups. Click a group to open its schools. Click empty space to step back.</li>` +
     `<li><strong>Heavy</strong> is the whole school ring, three lines each. <strong>All pairs</strong> draws every school pair. <strong>Findings</strong> lists every cross-cluster edge.</li>` +
     `<li><strong>Click a school</strong> to open it. Same-cluster principles sit on the left. Other schools sit on the right, grouped by relation.</li>` +
