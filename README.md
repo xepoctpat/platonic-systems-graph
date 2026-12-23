@@ -112,6 +112,7 @@ Local: open <http://127.0.0.1:8765/viewer/>. Or tell the agent `/viewer-server` 
 - Legend groups Flow and Map. Cluster colour stays in the cluster filter. **How to** in the right sidebar is the tutorial.
 - Filter by kind, cluster, and edge type.
 - **Laterals only** shows cyan + orange.
+- **Explain** writes each line of one node as a sentence: a shape and a phrase for the kind of relation, then the reason stored in `note`. Curves on the right join neighbours that also connect to each other. Name a second node to see the direct lines and what both connect to. Permalink: `#explain=kothar` or `#explain=kothar&with=enki`
 - Click a node to focus its neighbourhood. The sidebar splits inside / outside and shows each note.
 - **Findings** lists every cross-cluster edge. **New** highlights the last accepted pass (`data/latest.yaml`).
 - **Hinges** is the unweighted betweenness top 12. It does not resize the ring. **Hide Platonic** unchecks that cluster and reports the precomputed component count (`data/view.json`). One component is the success test.

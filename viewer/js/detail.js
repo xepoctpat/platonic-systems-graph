@@ -104,6 +104,7 @@ export function showGuide() {
     `<li><strong>Field</strong> groups neighboring schools. A line keeps every finding between two groups. Click a group to open its schools. Click empty space to step back.</li>` +
     `<li><strong>Heavy</strong> is the whole school ring, three lines each. <strong>All pairs</strong> draws every school pair. <strong>Findings</strong> lists every cross-cluster edge.</li>` +
     `<li><strong>Click a school</strong> to open it. Same-cluster principles sit on the left. Other schools sit on the right, grouped by relation.</li>` +
+    `<li><strong>Explain</strong> writes every line of one node as a sentence with its reason, and shows which neighbours also connect to each other. Name a second node to compare the two.</li>` +
     `<li><strong>Slots</strong> are peer occupants of one collision. <strong>Tours</strong> lay a named tension left to right. Tours are illustrations.</li>` +
     `<li><strong>Laterals</strong> keeps only cyan and orange. Field itself shows all six types.</li>` +
     `<li><strong>Findings</strong> lists every cross-cluster edge. <strong>New</strong> is the last accepted pass (` +
@@ -184,6 +185,7 @@ export function showNode(d) {
     `<div class="meta"><code>${esc(d.id)}</code> · ${esc(d.kind)} · ${esc(d.cluster)}${esc(role)}</div>` +
     `<p>${esc((d.description || "").trim())}</p>` +
     (d.refs ? `<div class="refs">${esc(d.refs)}</div>` : "") +
+    `<p><button type="button" data-open-explain="${esc(d.id)}">Explain these lines</button></p>` +
     conn +
     `<p class="empty">Left arc is this cluster. Right arc is everyone else. Permalink <code>#id=${esc(d.id)}</code></p>`;
 }
@@ -238,6 +240,7 @@ export function showEdge(d) {
     `<p>${esc(EDGE_MEANING[d.type] || "")}</p>` +
     `<p>${esc(d.note)}</p>` +
     `<div class="refs">versions: ${esc(d.versions || "—")}</div>` +
+    `<p><button type="button" data-open-explain="${esc(d.source)}" data-with="${esc(d.target)}">Explain this pair</button></p>` +
     `<p><button type="button" class="jump" data-jump="${esc(d.source)}" data-edge="${esc(d.id)}">Open ${esc(d.source)}</button></p>` +
     `<p><button type="button" class="jump" data-jump="${esc(d.target)}" data-edge="${esc(d.id)}">Open ${esc(d.target)}</button></p>`;
 }

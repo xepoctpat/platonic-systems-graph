@@ -24,6 +24,7 @@ export const state = {
   hingesOn: false,
   sheetOn: false,
   readingOn: false,
+  explainOn: false,
   parkAside: false,
   allClusters: []
 };

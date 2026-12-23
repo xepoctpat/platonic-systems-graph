@@ -30,6 +30,7 @@ import {
   syncMetaEdges,
   syncGroups
 } from "./layout.js";
+import { renderExplain } from "./explain.js";
 import { renderReading } from "./reading.js";
 import { renderSheet } from "./sheet.js";
 import { state } from "./state.js";
@@ -42,7 +43,42 @@ function showGraph() {
   if (state.cy) state.cy.resize();
 }
 
+function leaveExplain() {
+  if (!state.explainOn) return;
+  state.explainOn = false;
+  deactivate(["explain"]);
+  document.body.classList.remove("explaining");
+  document.getElementById("explain-view").hidden = true;
+  if (location.hash.startsWith("#explain=")) setHashId("");
+}
+
+function readExplainHash() {
+  if (!location.hash.startsWith("#explain=")) return null;
+  const params = new URLSearchParams(location.hash.slice(1));
+  return { id: params.get("explain"), withId: params.get("with") || "" };
+}
+
+function openExplain(id, withId) {
+  if (!state.explainOn) {
+    leaveSheet();
+    clearPath(false);
+    state.focusId = null;
+    state.explainOn = true;
+    document.getElementById("explain").classList.add("active");
+    deactivate(["field", "open-interiors", "heavy-pairs", "all-pairs", "help", "findings"]);
+    document.body.classList.add("explaining");
+    document.getElementById("cy").classList.add("off");
+    document.getElementById("explain-view").hidden = false;
+  }
+  renderExplain(document.getElementById("explain-view"), id, withId, (from, versus) => {
+    const next = "#explain=" + encodeURIComponent(from) + (versus ? "&with=" + encodeURIComponent(versus) : "");
+    if (location.hash !== next) history.pushState(null, "", next);
+    status.textContent = "Explain · each line and its reason";
+  });
+}
+
 function leaveReading() {
+  leaveExplain();
   state.readingOn = false;
   const btn = document.getElementById("reading");
   if (btn) btn.classList.remove("active");
@@ -342,7 +378,7 @@ function openFromSheet(nodeId) {
 }
 
 function restoreGraphMode() {
-  if (state.sheetOn || state.readingOn) return;
+  if (state.sheetOn || state.readingOn || state.explainOn) return;
   if (state.fieldMode) document.getElementById("field").classList.add("active");
   else document.getElementById("open-interiors").classList.add("active");
   if (state.schoolRing && state.heavyPairs) document.getElementById("heavy-pairs").classList.add("active");
@@ -391,6 +427,11 @@ function openReading(kind, row) {
 }
 
 function applyHash() {
+  const explained = readExplainHash();
+  if (explained) {
+    openExplain(explained.id, explained.withId);
+    return true;
+  }
   const id = readHashId();
   if (!id || !state.cy) return false;
   const node = state.cy.getElementById(id);
@@ -767,12 +808,17 @@ async function init() {
       if (row) openReading("tour", row);
       return;
     }
+    const explainBtn = ev.target.closest("[data-open-explain]");
+    if (explainBtn) {
+      openExplain(explainBtn.dataset.openExplain, explainBtn.dataset.with);
+      return;
+    }
     const btn = ev.target.closest("button.jump");
     if (!btn) return;
     openJump(btn.getAttribute("data-jump"), btn.getAttribute("data-edge"));
   });
   window.addEventListener("hashchange", () => {
-    leaveSheet();
+    if (!readExplainHash()) leaveSheet();
     if (!applyHash()) {
       state.focusId = null;
       applyFilter();
@@ -920,6 +966,10 @@ async function init() {
   document.getElementById("fit").addEventListener("click", () => {
     leaveSheet();
     cy.fit(cy.elements(":visible"), 30);
+  });
+  document.getElementById("explain").addEventListener("click", () => {
+    if (state.explainOn) document.getElementById("field").click();
+    else openExplain(state.focusId);
   });
   document.getElementById("sheet").addEventListener("click", () => {
     if (state.sheetOn) {
