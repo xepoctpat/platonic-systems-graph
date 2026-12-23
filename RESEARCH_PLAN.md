@@ -247,6 +247,23 @@ flowchart LR
   mitra ---|"orange · companion"| avestan-mithra
 ```
 
+### 10. Builder of a god’s house
+
+Pass 2026-12-23. Unclassified. Skip. No edge between `kothar` and `hephaestus`. No new node. No YAML change.
+
+Claim: Kothar and Hephaestus are both divine artisans who build houses for gods.
+
+The rule was set before the sort. If Kothar only advises or is commissioned, there is no edge. The Iliad puts the finished work on Hephaestus. The Baal Cycle puts the commission on Kothar, and the line that raises the house does not name who raised it. Three renderings of KTU 1.4 VI 16–17 give three subjects: “his house is built” (Ginsberg), “he builds his house” (intertextual.bible), “they constructed” (Sapiru Project). The Ugaritic was not opened. After the fire Baal says “My house have I builted of silver.”
+
+| Attribute | Kothar | Hephaestus |
+|---|---|---|
+| Builds a god’s house | Commissioned: “Quickly the house shalt thou build” (KTU 1.4 V). He offers the window (V–VI). The builder is not named when the house is raised (VI 16–17) | “For each one a palace had been built with cunning skill by the famed Hephaestus” (Iliad 1.605–608) |
+| Makes the storm god’s weapon | Brings down two clubs and names them (KTU 1.2 IV). The making is not stated | |
+
+Zeus’s thunderbolt is made by the Cyclopes (Hesiod, Theogony 139–141). That cell stays blank for Hephaestus.
+
+Open question: does a named passage say that Kothar built the house, and not only that he was told to?
+
 ---
 
 ## The graph as the instrument
@@ -312,6 +329,7 @@ Skip when the pass would add a god, a text, or a function that the lateral does 
 | 7 | Kingship | Both nodes exist | Encoded 2026-11-22. Partial swap. One orange lateral. Covenant and eye edges unchanged |
 | 8 | Chariot | Both nodes exist | Encoded 2026-11-22. Shared attribute. One cyan lateral. Ṛgveda 5.63.1 and Yt. 10.124–125 |
 | 9 | Companion | Both nodes exist | Encoded 2026-11-22. Partial swap. One orange lateral. Ṛgveda 5.72 and Yt. 10.145 |
+| 10 | Builder of a god’s house | Both nodes exist | Tested 2026-12-23. Unclassified. No edge. Iliad 1.605–608 names the builder. KTU 1.4 VI 16–17 does not |
 
 ---
 
@@ -339,6 +357,7 @@ Skip when the pass would add a god, a text, or a function that the lateral does 
 - 2026-11-22. Horizon sailing. Unclassified. Skip. Budge, Book of Am-Tuat (1905), p. 270: “Thou sailest over the Horizon, thou takest up thy place in thy shrine.” Ṛgveda 1.50.8–9 is a yoked team. Homeric Hymn 31.8–15 is a golden-yoked chariot. Those are not the same motion. No edge from `re` to `surya` or `helios` for this sentence. The cyan day-car edge stays. `data/latest.yaml` stays `companion`. Side findings, not encodes: the praise around the sailing, including his own birth and “descend thou into the sky”; the frame that they sing from dawn in the Hall of the east; Ṛgveda 1.50.7 traverses sky and mid-air; Hymn 31.15a rests at the peak of heaven, and line 16 sends the horses through heaven to Ocean.
 - 2026-11-22. Isis finding. Unclassified. Skip. Mercer 1952, Utterance 357, §584a: “Isis and Nephthys have seen thee; they have found thee.” A seeing and a finding. It is not “Gathering of pieces; return without leaving the cosmos.” No citation of Utterance 357 on the `isis` → `osiris` edge. No second `isis` → `osiris` edge. No edge between `re` and `osiris`. `data/latest.yaml` stays `companion`. Side findings, not encodes: care and protection (§584b and §592a); giving to Horus (§584c); limb-assembly in Utterances 364, 366, and 367. Utterance 364 §616a–c has Nephthys assemble the limbs, and §617a–b has Horus unite them. Utterance 366 §628a has the two sisters come and heal him. Utterance 367 §635a–b has Horus collect the limbs and put him together. Utterance 364 §610c, they have healed him, stays with those utterances.
 - 2026-11-23. Limb assembly. Shared attribute. Citation on the existing green edge `nephthys` → `osiris`. Type, direction, and strength unchanged. Nephthys assembled for Osiris all his limbs and made them well (Mercer 1952, Utterance 364, §616a–c). No second edge. The `isis` → `osiris` edge is not cited. No `horus` node. No edge between `re` and `osiris`. Validate OK: 242 nodes, 628 edges, 42 systems, 200 principles, 33 clusters. `data/latest.yaml` is `limb-assembly`. Side finding, not an encode: Utterance 367, §635, Horus collected the limbs and put him together.
+- 2026-12-23. Builder of a god’s house. Unclassified. Skip. Iliad 1.605–608 (Murray): each god’s palace was built with cunning skill by Hephaestus. KTU 1.4 V–VI (Ginsberg): Baal tells Kothar to build the house, and the line that raises it (VI 16–17) names no builder. No edge between `kothar` and `hephaestus`. No node. No YAML change. `data/latest.yaml` stays `limb-assembly`. Side findings, not encodes: KTU 1.4 I, the smith goes up to the bellows with the tongs in his hands and melts silver and gold, beside Iliad 18.372 and 18.468–477, where Hephaestus works his bellows and puts bronze, tin, gold, and silver on the fire; Iliad 18.369–371, Hephaestus built his own house of bronze; KTU 1.4 VII, a casement is opened in the house; KTU 1.2 IV, Kothar brings and names the clubs, and the existing `tvastr`–`kothar` edge “Two smiths of weapons and forms” cites no passage; Ṛgveda 1.32.2, Tvaṣṭṛ fashioned Indra’s bolt.
 
 ```mermaid
 flowchart LR
